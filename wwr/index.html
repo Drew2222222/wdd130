@@ -1,43 +1,83 @@
 <!DOCTYPE html>
 <html lang="en-US">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrew Mariri | WDD 130</title>
-    <meta name="description" content="Andrew Mariri's personal website for WDD 130. Learn about his background, Zimbabwe, and journey learning web development.">
+    <meta name="description" content="Join Splash White Water Rafting in Victoria Falls, Zimbabwe, for guided river adventures, memorable trips, and safe rafting experiences.">
     <meta name="author" content="Andrew Mariri">
-    <link rel="stylesheet" href="styles/styles.css">
+    <title>Home | Splash White Water Rafting</title>
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
-
 <body>
     <header>
-        <nav>
-            <a href="#">Home</a>
-            <a href="wwr/">Rafting Website</a>
+        <img src="images/logo.jpg" alt="Splash White Water Rafting logo">
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
-
     </header>
 
-    <main>
-        <h1>Andrew Mariri | WDD 130</h1>
+    <main class="home-page">
+        <section class="home-hero" aria-labelledby="hero-title">
+            <img src="images/rafting-hero.jpg" alt="A rafting team navigating whitewater on a river">
+            <div class="home-hero-content">
+                <h1 id="hero-title">Make Your Next Adventure Splash!</h1>
+                <p>Experience the excitement of whitewater rafting with our friendly, experienced river guides.</p>
+                <a class="button-link" href="trips.html">Explore Our Trips</a>
+            </div>
+        </section>
 
-        <img src="images/profile.jpeg" alt="Andrew Mariri profile picture" width="200">
+        <section class="newsletter" aria-labelledby="newsletter-title">
+            <div>
+                <h2 id="newsletter-title">Get River Updates</h2>
+                <p>Sign up for news about rafting trips, special offers, and upcoming adventures.</p>
+            </div>
+            <form action="#" method="get">
+                <div class="newsletter-fields">
+                    <label for="newsletter-name">Name</label>
+                    <input type="text" id="newsletter-name" name="name" autocomplete="name" required>
+                    <label for="newsletter-email">Email</label>
+                    <input type="email" id="newsletter-email" name="email" autocomplete="email" required>
+                    <button type="submit">Sign Me Up</button>
+                </div>
+            </form>
+        </section>
 
-        <p>Andrew Mariri is a student learning web development. He is developing his skills in HTML and CSS while building practical websites.</p>
+        <section class="home-grid" aria-label="Rafting experiences">
+            <article class="home-feature">
+                <img src="images/rafting-adventure1.jpg" alt="Rafters paddling through a fast-moving rapid">
+                <div>
+                    <h2>Adventure for Everyone</h2>
+                    <p>Whether you are trying rafting for the first time or looking for a challenge, our guided trips offer exciting experiences for different skill levels.</p>
+                    <a href="trips.html">Find a trip that suits you</a>
+                </div>
+            </article>
+            <article class="home-feature">
+                <img src="images/rafting-history.jpg" alt="A rafting group enjoying the river together">
+                <div>
+                    <h2>Guides Who Put Safety First</h2>
+                    <p>Our guides help guests prepare for the river, understand the route, and work together as a team. We put safety, service, and respect for nature first.</p>
+                    <a href="about.html">Learn about our company</a>
+                </div>
+            </article>
+        </section>
+
+        <section class="home-bottom-cta">
+            <h2>Your River Adventure Starts Here</h2>
+            <p>Choose your experience and get ready to enjoy the beauty and excitement of Zimbabwe's rivers.</p>
+            <a class="button-link" href="trips.html">View Available Trips</a>
+        </section>
     </main>
 
-    <aside>
-        <h2>Zimbabwe</h2>
-
-        <img src="images/zimbabwe.jpg" alt="Landscape in Zimbabwe">
-
-        <p>Zimbabwe is a landlocked country in southern Africa, known for its beautiful landscapes and rich cultural heritage.</p>
-    </aside>
-
     <footer>
-        <p>&copy; 2026 Andrew Mariri | Zimbabwe.</p>
+        <p>&copy; 2026 Splash White Water Rafting | Andrew Mariri</p>
+        <nav class="socialmedia" aria-label="Social media">
+            <a href="https://facebook.com"><img src="images/facebook.jpg" alt="Facebook"></a>
+            <a href="https://linkedin.com"><img src="images/linked-in.jpg" alt="LinkedIn"></a>
+            <a href="https://instagram.com"><img src="images/instagram.jpg" alt="Instagram"></a>
+        </nav>
     </footer>
 </body>
-
 </html>
